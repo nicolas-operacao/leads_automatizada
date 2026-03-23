@@ -1,0 +1,13 @@
+{
+  "name": "leadsautomatico",
+  "version": "1.0.0",
+  "description": "Distribuicao automatica de leads",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
